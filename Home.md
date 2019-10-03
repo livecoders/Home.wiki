@@ -5,7 +5,7 @@ We're a stream team of Live Coders who broadcast development-based edutainment o
 
 ## Meet the Live Coders
 [About Live Coding and Streaming on Twitch](https://github.com/livecoders/Home/wiki/Live-Coding-and-Streaming-on-Twitch)  
-Team Mission Statement  
+[Team Mission Statement](https://github.com/livecoders/Home/wiki/Team-Mission-Statement)  
 Members  
 [Requirements](https://github.com/livecoders/Home/wiki/Requirements)  
 Join the team!  
