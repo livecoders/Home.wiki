@@ -8,6 +8,7 @@ So you're streaming some awesome and engaging live coding? Have you considered b
 2. Next, make sure that 'Store Past Broadcasts' is enabled in your channel settings so we can review your coding streams.  
 
 ![store past broadcast in channel settings](https://i.imgur.com/4YSNqQb.png)
+
 3. And finally, [create an issue](https://github.com/livecoders/Home/issues) in this repo using the following template. 
 
 ---
