@@ -11,17 +11,11 @@ So you're streaming some awesome and engaging live coding? Have you considered b
 - And finally, [create an issue](https://github.com/livecoders/Home/issues) in this repo using the following template. 
 
 ---
-**NAME:** Application   
+## Application Issue Template
 
-**ABOUT:** Apply to join the Live Coders!   
- 
-**TITLE:** Application for Membership
-
-**LABEL:**  application      
-
-**ASSIGNEE:** csharpfritz  
-
----
+| NAME | ABOUT | TITLE | LABEL | ASSIGNEE |
+|--|--|--|--|--|
+| Application | Apply to join the Live Coders! | Application for Membership | application | csharpfritz |
 
 ```markdown
 **What is the URL for your Twitch channel?**
