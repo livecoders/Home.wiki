@@ -6,13 +6,13 @@ We're a stream team of Live Coders who broadcast development-based edutainment o
 ## Meet the Live Coders
 [About Live Coding and Streaming on Twitch](https://github.com/livecoders/Home/wiki/Live-Coding-and-Streaming-on-Twitch)  
 [Team Mission Statement](https://github.com/livecoders/Home/wiki/Team-Mission-Statement)  
-Members  
+[Members](https://github.com/livecoders/Home/tree/master/resources/members.md)  
 [Requirements](https://github.com/livecoders/Home/wiki/Requirements)  
 [Join the team!](https://github.com/livecoders/Home/wiki/Join-the-team!)  
-Events we're attending  
+[Events we're attending](https://github.com/livecoders/Home/tree/master/resources/events.md)  
 
 ## Resources
-Learning  
-Teaching  
-Streaming  
-Conferences, usergroups, & meetups  
+[Learning](https://github.com/livecoders/Home/wiki/Learning)  
+[Teaching](https://github.com/livecoders/Home/wiki/Teaching)  
+[Streaming](https://github.com/livecoders/Home/wiki/Streaming)  
+[Conferences, usergroups, & meetups](https://github.com/livecoders/Home/wiki/Events,-Conferences,-&-Meetups)  
