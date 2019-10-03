@@ -4,11 +4,11 @@ So you're streaming some awesome and engaging live coding? Have you considered b
 
 ## Here's our team's application process
 
-- First, to apply as a member of the team, you need to [meet the requirements](https://github.com/livecoders/Home/wiki/Requirements).
-- Next, make sure that 'Store Past Broadcasts' is enabled in your channel settings so we can review your coding streams.  
+1. First, to apply as a member of the team, you need to [meet the requirements](https://github.com/livecoders/Home/wiki/Requirements).
+2. Next, make sure that 'Store Past Broadcasts' is enabled in your channel settings so we can review your coding streams.  
 
 ![store past broadcast in channel settings](https://i.imgur.com/4YSNqQb.png)
-- And finally, [create an issue](https://github.com/livecoders/Home/issues) in this repo using the following template. 
+3. And finally, [create an issue](https://github.com/livecoders/Home/issues) in this repo using the following template. 
 
 ---
 ## Application Issue Template
