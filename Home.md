@@ -1,4 +1,5 @@
-Welcome to the wiki! We're a stream team of Live Coders who broadcast development-based edutainment on Twitch.
+# Welcome to the Live Coders' Knowledge Base!
+We're a stream team of Live Coders who broadcast development-based edutainment on Twitch.
 
 ### [🔴 Watch Live Coding Streams](https://twitch.tv/team/livecoders)
 
