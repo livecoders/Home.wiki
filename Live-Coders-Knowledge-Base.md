@@ -1,8 +1,9 @@
-Welcome to the wiki! We're a Twitch stream team of Live Coders who broadcast development-based edutainment. Live streaming provides an amazing opportunity for knowledge-transfer and is a great platform for sharing the joys (and trials) of coding.
+Welcome to the wiki! We're a stream team of Live Coders who broadcast development-based edutainment on Twitch.
 
 ### [🔴 Watch Live Coding Streams](https://twitch.tv/team/livecoders)
 
 ## Meet the Live Coders
+About Live Coding and Streaming on Twitch  
 Team Mission Statement  
 Members  
 Requirements  
