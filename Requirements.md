@@ -1,5 +1,5 @@
 We want to ensure that broadcasters on the team are makers who have made a commitment to broadcast on the Twitch platform with a _positive and welcoming atmosphere_. 
-
+ 
 **Members and prospective members:**
 
 - Twitch Affiliate or Partner status
