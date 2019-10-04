@@ -1,1 +1,1 @@
-_coming soon!! ^_^_
+_coming soon!!_
