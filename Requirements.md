@@ -10,4 +10,4 @@ We want to ensure that broadcasters on the team are makers who have made a commi
 
 Once we've received your [application for team membership](https://github.com/livecoders/Home/wiki/Join-the-team!), Live Coder team members will review and ensure that prospective channels meet these requirements before admitting new members to the team.
 
-Interested in joining the team? Learn more about the application process here.
+Interested in joining the team? [Learn more about the application process here](https://github.com/livecoders/Home/wiki/Join-the-team!).
