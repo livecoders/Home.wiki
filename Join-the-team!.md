@@ -1,4 +1,4 @@
-So you're streaming some awesome and engaging live coding? Have you considered becoming a member of a positive team of Computer Science & Engineering edutainers on Twitch? 
+So you're streaming some awesome and engaging live coding? Have you considered becoming a member of a positive team of Computer Science & Engineering edutainers on Twitch?  
 
 > Thank you for your contribution to the Twitch Science & Technology community! 
 
