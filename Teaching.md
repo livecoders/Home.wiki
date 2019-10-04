@@ -1,1 +1,1 @@
-_WIP! But we'll be linking to resources for teaching languages our team members are proficient and stream in._
+_WIP! But we'll be linking to resources for teaching languages our team members are proficient and stream in._ 
