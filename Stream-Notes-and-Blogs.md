@@ -39,6 +39,7 @@ blog: https://ardalis.com/blog
 ## talk2megooseman
 
 - Dev: https://dev.to/talk2megooseman
+- Stream Content: https://www.notion.so/talk2megooseman/Welcome-to-the-Goose-Nest-ac6854dc30494d3288b0776c93e6d0bc
 
 ## TheMichaelJolley
 
