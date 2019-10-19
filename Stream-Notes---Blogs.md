@@ -31,6 +31,11 @@ blog: https://ardalis.com/blog
 
 - Blog: https://www.ramblinggeek.co.uk/
 
+## Sorskoot
+
+- Stream-notes: https://timmykokke.com/twitch
+- Blog: https://timmykokke.com/blog
+
 ## talk2megooseman
 
 - Dev: https://dev.to/talk2megooseman
