@@ -17,3 +17,4 @@ We're a stream team of Live Coders who broadcast development-based edutainment o
 [Streaming](https://github.com/livecoders/Home/wiki/Streaming)  
 [Conferences, usergroups, & meetups](https://github.com/livecoders/Home/wiki/Events,-Conferences,-&-Meetups)  
 [Streams Notes & Blogs](https://github.com/livecoders/Home/wiki/Stream-Notes-and-Blogs)  
+[Artists & VFX for hire](https://github.com/livecoders/Home/wiki/Art-and-VFX-creators)
