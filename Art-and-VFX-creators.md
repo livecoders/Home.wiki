@@ -11,6 +11,8 @@ Tunayo - [Twitter](https://twitter.com/tunayo) - [Portfolio](https://artbytuna.c
 
 Queen Beanie - [Twitter](https://twitter.com/queenbeanie) - [Portfolio](https://queenbeanie.storenvy.com) - [Email](mailto:queenbeaneh@gmail.com)
 
+KorgiKandi - [Twitter](https://twitter.com/KorgiKandi) - [Portfolio](https://korgikandi.com) - [Email](mailto:hello@korgikandi.com)
+
 # Video Editing/Effects/Animations
 
 Angeltje - [Twitter](https://twitter.com/angeltje) - [Email](mailto:ask.angeltje@gmail.com)
