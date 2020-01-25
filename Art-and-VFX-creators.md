@@ -21,6 +21,8 @@ Anorland The GameDad - [Twitter](https://twitter.com/gamedadjf) - [Email](mailto
 
 Beetle Von Jukes - [Twitter](https://twitter.com/beetlejukes) - [Portfolio](https://instagram.com/btljks)
 
+ElliFace - [Twitter](https://twitter.com/Elliya) - [Email](mailto:Elliface@iscool.af)
+
 Scrubble Bath - [Twitter](https://twitter.com/scrubblebath) - [Example](https://youtu.be/7w-B4oYA2Ac) - [Email](mailto:sevendeadlycynsontwitch@gmail.com)
 
 Nico - [Twitter](https://twitter.com/mori_sonando) - [Portfolio](https://nicapo1995.wixsite.com)
