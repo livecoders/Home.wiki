@@ -20,4 +20,4 @@ We're a stream team of Live Coders who broadcast development-based edutainment o
 [Artists & VFX for hire](https://github.com/livecoders/Home/wiki/Art-and-VFX-creators)
 
 ## Weekly Discussion
-[Dead Air - What it is and why you should avoid it](https://github.com/livecoders/Home/wiki/Learning)
+[Dead Air - What it is and why you should avoid it?](https://github.com/livecoders/Home/wiki/Dead-Air---What-it-is-and-why-you-should-avoid-it)
