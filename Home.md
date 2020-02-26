@@ -18,3 +18,6 @@ We're a stream team of Live Coders who broadcast development-based edutainment o
 [Conferences, usergroups, & meetups](https://github.com/livecoders/Home/wiki/Events,-Conferences,-&-Meetups)  
 [Streams Notes & Blogs](https://github.com/livecoders/Home/wiki/Stream-Notes-and-Blogs)  
 [Artists & VFX for hire](https://github.com/livecoders/Home/wiki/Art-and-VFX-creators)
+
+## Weekly Discussion
+[Dead Air - What it is and why you should avoid it](https://github.com/livecoders/Home/wiki/Learning)
