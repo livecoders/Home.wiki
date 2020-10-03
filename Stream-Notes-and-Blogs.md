@@ -22,12 +22,6 @@ blog: https://ardalis.com/blog
 
 - Blog: https://reynders.co/
 
-## Lannonbr
-
-- Stream Notes: https://www.notion.so/Lannonbr-Livestream-Notes-30e76904569b4c9aaebdd8422644fc0d
-- Blog: https://lannonbr.com/blog/
-- Dev: https://dev.to/lannonbr/
-
 ## NinjaBunny9000
 
 - Dev: https://dev.to/ninjabunny9000
