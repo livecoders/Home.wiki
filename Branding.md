@@ -1,6 +1,6 @@
 Table of Contents
 
-* Origin Story 
+* [Origin Story](https://github.com/livecoders/Home/wiki/Origin-Story) 
 * About Us, Our Mission, Core Values 
 * Logo 
 * Logo construction and clear space 
