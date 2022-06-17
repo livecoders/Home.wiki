@@ -8,8 +8,8 @@ We're a stream team of Live Coders who broadcast development-based edutainment o
 [Team Mission Statement](https://github.com/livecoders/Home/wiki/Team-Mission-Statement)  
 [Members](https://github.com/livecoders/Home/tree/master/resources/members.md)  
 [Requirements](https://github.com/livecoders/Home/wiki/Requirements)  
-Join the team! - open an issue and fill out the template
 [Events we're attending](https://github.com/livecoders/Home/tree/master/resources/events.md)  
+Join the team! - open an issue and fill out the template 
 
 ## Resources
 [Learning](https://github.com/livecoders/Home/wiki/Learning)  
